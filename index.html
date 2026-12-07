@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lipe Linux: sistema livre baseado no Debian</title>
+  <meta name="description" content="Lipe Linux é um sistema operacional livre e de código aberto, baseado no Debian 13, com a área de trabalho KDE Plasma, em português.">
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <a class="marca" href="#">
+      <img src="img/logo.png" alt="" width="40" height="40">
+      <span>Lipe Linux</span>
+    </a>
+    <nav aria-label="Seções">
+      <a href="#programas">Programas</a>
+      <a href="#instalar">Como instalar</a>
+      <a class="nav-baixar" href="#baixar">Baixar</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="abertura">
+      <div class="abertura-texto">
+        <h1>Lipe Linux</h1>
+        <p class="lide">Um sistema operacional livre e de código aberto, baseado no Debian 13 e com a área de trabalho KDE Plasma. Vem em português, com os programas do dia a dia já instalados.</p>
+        <div class="acoes">
+          <!-- O link supõe a ISO publicada na mesma pasta do site; troque pelo endereço real de download. -->
+          <a class="botao" href="lipe-linux-1.0-amd64.hybrid.iso" download>Baixar a ISO (3,3 GB)</a>
+          <a class="link-forte" href="#instalar">Como instalar</a>
+        </div>
+        <p class="nota">Versão 1.0 de teste, para computadores de 64 bits.</p>
+      </div>
+      <div class="abertura-tela">
+        <svg class="mancha" viewBox="0 0 600 520" aria-hidden="true" focusable="false">
+          <path d="M92 64C178 6 330-12 438 40c96 46 168 150 150 262-16 98-94 152-196 186-118 40-262 40-336-34C-6 392-12 270 18 182 34 134 54 90 92 64Z"/>
+        </svg>
+        <a class="tela" href="img/area-de-trabalho.jpg">
+          <img src="img/area-de-trabalho.jpg" width="1280" height="800"
+               alt="Área de trabalho do Lipe Linux com o menu aberto, mostrando a busca por programas.">
+        </a>
+      </div>
+    </section>
+
+    <aside class="aviso" aria-label="Estado do projeto">
+      <p><strong>Esta é uma versão de teste.</strong> Experimente primeiro no modo ao vivo, que roda direto do pendrive sem mexer no seu computador, ou numa máquina virtual. Não instale num computador com arquivos importantes sem antes fazer cópia de segurança.</p>
+    </aside>
+
+    <section class="secao" aria-labelledby="t-uso">
+      <h2 id="t-uso">Como é usar o Lipe Linux</h2>
+      <p class="secao-lide">Imagens reais do sistema, capturadas numa máquina virtual.</p>
+      <div class="galeria">
+        <figure class="larga">
+          <a href="img/area-de-trabalho.jpg"><img src="img/area-de-trabalho.jpg" width="1280" height="800" loading="lazy"
+             alt="Menu de aplicativos com a busca digitada, listando o instalador e a Central de aplicativos."></a>
+          <figcaption>Para abrir um programa, clique no gato e digite o nome do que procura.</figcaption>
+        </figure>
+        <figure>
+          <a href="img/videos.jpg"><img src="img/videos.jpg" width="1280" height="800" loading="lazy"
+             alt="Reprodutor de mídias VLC aberto, com a janela de privacidade em português."></a>
+          <figcaption>Vídeos e músicas tocam no VLC, que pede permissão antes de buscar dados na internet.</figcaption>
+        </figure>
+        <figure>
+          <a href="img/bloqueio.jpg"><img src="img/bloqueio.jpg" width="1280" height="800" loading="lazy"
+             alt="Tela de bloqueio com relógio, data em português e o papel de parede com o gato do Lipe Linux."></a>
+          <figcaption>Tela de bloqueio com data em português e o papel de parede do Lipe Linux.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="secao" id="programas" aria-labelledby="t-programas">
+      <h2 id="t-programas">O que já vem instalado</h2>
+      <div class="programas">
+        <div>
+          <h3>Trabalho e escola</h3>
+          <ul>
+            <li>LibreOffice: textos, planilhas, apresentações e desenhos</li>
+            <li>Firefox, para navegar</li>
+            <li>Thunderbird, para e-mail</li>
+            <li>Okular, para ler PDF</li>
+            <li>Kate, editor de texto</li>
+            <li>Skanpage, para digitalizar documentos</li>
+            <li>KDE Connect, para ligar o celular ao computador</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Estudo</h3>
+          <ul>
+            <li>KAlgebra, calculadora gráfica</li>
+            <li>KGeography, para aprender geografia</li>
+            <li>Stellarium, um planetário</li>
+            <li>Xournal++, para anotar à mão em PDFs</li>
+            <li>KCalc, calculadora</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Lazer</h3>
+          <ul>
+            <li>VLC, para vídeos</li>
+            <li>Elisa, para músicas</li>
+            <li>Gwenview, para fotos</li>
+            <li>KolourPaint, para desenhar</li>
+            <li>Paciência e Campo Minado</li>
+          </ul>
+        </div>
+      </div>
+      <p class="secao-rodape">Precisa de mais? A Central de aplicativos (Discover) instala outros programas do Debian com alguns cliques.</p>
+    </section>
+
+    <section class="secao" id="instalar" aria-labelledby="t-instalar">
+      <h2 id="t-instalar">Como instalar</h2>
+      <ol class="passos">
+        <li>
+          <div class="passo-texto">
+            <h3>Baixe a ISO e confira o arquivo</h3>
+            <p>O código SHA-256 do arquivo baixado deve ser igual ao que aparece em <a href="#baixar">Baixar</a>. No Windows, abra o PowerShell na pasta do arquivo e rode:</p>
+            <pre><code>Get-FileHash .\lipe-linux-1.0-amd64.hybrid.iso</code></pre>
+            <p>No Linux: <code>sha256sum lipe-linux-1.0-amd64.hybrid.iso</code></p>
+          </div>
+        </li>
+        <li>
+          <div class="passo-texto">
+            <h3>Grave num pendrive de 8 GB ou mais</h3>
+            <p>Use um programa como o Rufus, no Windows, ou o Gravador de imagens ISO do KDE, no Linux. Tudo o que estiver no pendrive será apagado.</p>
+          </div>
+        </li>
+        <li>
+          <div class="passo-texto">
+            <h3>Ligue o computador pelo pendrive</h3>
+            <p>Ao ligar, aperte a tecla do menu de inicialização (costuma ser F12, F11 ou Esc, depende do fabricante) e escolha o pendrive. No menu do Lipe Linux, aperte Enter em <em>Live system</em>.</p>
+          </div>
+          <figure>
+            <img src="img/inicializacao.jpg" width="800" height="600" loading="lazy"
+                 alt="Menu de inicialização com o gato do Lipe Linux e as opções Live system, modo de segurança e utilitários.">
+          </figure>
+        </li>
+        <li>
+          <div class="passo-texto">
+            <h3>Experimente e abra o instalador</h3>
+            <p>O sistema roda do pendrive, sem alterar nada. Quando quiser instalar, clique em <em>Instalar Lipe Linux</em> e responda às perguntas. A opção <em>Formatar o disco</em> apaga tudo o que estiver nele.</p>
+          </div>
+          <figure>
+            <img src="img/instalador.jpg" width="1280" height="800" loading="lazy"
+                 alt="Tela de boas-vindas do instalador do Lipe Linux, em português.">
+          </figure>
+        </li>
+        <li>
+          <div class="passo-texto">
+            <h3>Aguarde e reinicie</h3>
+            <p>A instalação funciona mesmo sem internet. Na nossa máquina virtual, a cópia levou cerca de meia hora. No fim, marque <em>Reiniciar agora</em> e retire o pendrive.</p>
+          </div>
+          <figure>
+            <img src="img/instalado.jpg" width="1280" height="800" loading="lazy"
+                 alt="Instalador mostrando a mensagem Tudo pronto, com a opção Reiniciar agora.">
+          </figure>
+        </li>
+      </ol>
+    </section>
+
+    <section class="baixar" id="baixar" aria-labelledby="t-baixar">
+      <div class="baixar-dentro">
+        <h2 id="t-baixar">Baixar</h2>
+        <a class="botao" href="lipe-linux-1.0-amd64.hybrid.iso" download>Baixar a ISO (3,3 GB)</a>
+        <dl class="ficha">
+          <div><dt>Arquivo</dt><dd>lipe-linux-1.0-amd64.hybrid.iso</dd></div>
+          <div><dt>Tamanho</dt><dd>3,3 GB (3.288.334.336 bytes)</dd></div>
+          <div><dt>Computador</dt><dd>64 bits (amd64), com UEFI ou BIOS</dd></div>
+          <div><dt>Base</dt><dd>Debian 13 “trixie” e KDE Plasma 6</dd></div>
+          <div><dt>Testado em</dt><dd>Máquina virtual com 4 GB de memória e 40 GB de disco</dd></div>
+          <div class="ficha-hash"><dt>SHA-256</dt><dd><code>5f378839e67ff7d4e6cbd8581f4ea3a54d40af32e04f79be4c4f271fe08d77b5</code></dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Lipe Linux é software livre e de código aberto, montado a partir dos pacotes do Debian. O projeto não é afiliado ao Debian nem ao KDE.</p>
+    <p class="marcas">Debian é marca registrada da Software in the Public Interest, Inc. KDE e Plasma são marcas registradas do KDE e.V. Linux é marca registrada de Linus Torvalds. Fontes Noto sob a SIL Open Font License.</p>
+  </footer>
+</body>
+</html>
